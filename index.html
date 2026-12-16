@@ -1,0 +1,27 @@
+---
+layout: default
+nav: home
+---
+<section class="hero">
+  <h1>你好，我是<span>繁星</span><img alt="" src="{{ '/assets/star.svg' | relative_url }}" width="38" height="38"></h1>
+  <p>这里记录我的编程实践、开源项目与生活随笔。</p>
+  <div class="actions">
+    <a href="https://github.com/{{ site.author }}" target="_blank" rel="noopener">{% include icon.html name='github' %}GitHub</a>
+    <a href="{{ '/blog/' | relative_url }}">{% include icon.html name='book' %}阅读博客</a>
+  </div>
+</section>
+<section class="block">
+  <div class="heading">
+    <h2>{% include icon.html name='folder' %}精选项目</h2>
+    <a href="{{ '/projects/' | relative_url }}">全部项目 {% include icon.html name='right' %}</a>
+  </div>
+  {% include projects.html %}
+</section>
+<section class="block">
+  <div class="heading">
+    <h2>{% include icon.html name='note' %}最新文章</h2>
+    <a href="{{ '/blog/' | relative_url }}">全部文章 {% include icon.html name='right' %}</a>
+  </div>
+  {% assign recent = site.posts | slice: 0, 3 %}
+  {% include posts.html entries=recent %}
+</section>

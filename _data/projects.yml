@@ -1,0 +1,16 @@
+- name: umiriCopy
+  icon: copy
+  description: 一键复制推文和 Instagram 帖子的浏览器扩展，支持图片复制与翻译。
+  language: TypeScript
+  stars: 1
+  fork: true
+- name: Python_Homework
+  icon: terminal
+  description: Python 课程作品，包含电影管理系统和 B 站视频下载工具。
+  language: Python
+  stars: 8
+- name: FanXingForum
+  icon: coffee
+  description: 为论坛毕业设计搭建的 Java 初始项目，使用 Maven 管理依赖。
+  language: Java
+  stars: 1

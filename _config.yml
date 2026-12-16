@@ -1,3 +1,23 @@
-theme: jekyll-theme-minimal
-title: FanXing's homepage
-description: Bookmark this to keep an eye on my project updates!
+title: 繁星
+description: 繁星的个人主页，分享 GitHub 项目、编程笔记和生活随笔。
+url: https://fanxing-cn.github.io
+repository: FanXing-CN/fanxing-cn.github.io
+author: FanXing-CN
+lang: zh-CN
+timezone: Asia/Shanghai
+permalink: /blog/:year/:month/:day/:title/
+plugins:
+  - jekyll-github-metadata
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      nav: blog
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - _check
+  - vendor

@@ -1,0 +1,15 @@
+<div class="list">
+  {% for post in include.entries %}
+    <a href="{{ post.url | relative_url }}" class="row post-row">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+      <div class="row-body">
+        <h3>{{ post.title | escape }}</h3>
+        {% if page.nav == 'blog' %}<p>{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 100 | escape }}</p>{% endif %}
+      </div>
+      {% if post.tags.first %}<small>{{ post.tags.first | escape }}</small>{% endif %}
+      {% include icon.html name='right' %}
+    </a>
+  {% else %}
+    <p class="empty">还没有发表文章。</p>
+  {% endfor %}
+</div>

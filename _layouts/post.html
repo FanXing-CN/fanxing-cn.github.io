@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article>
+  <a class="back" href="{{ '/blog/' | relative_url }}">{% include icon.html name='right' %}全部文章</a>
+  <h1>{{ page.title | escape }}</h1>
+  <div class="byline">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y 年 %m 月 %d 日' }}</time>
+    {% for tag in page.tags %}<small>{{ tag | escape }}</small>{% endfor %}
+  </div>
+  <div class="prose">{{ content }}</div>
+  <nav class="adjacent" aria-label="相邻文章">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} →</a>{% endif %}
+  </nav>
+</article>

@@ -1,0 +1,18 @@
+<div class="projects">
+  {% for item in site.data.projects %}
+    {% assign repo = site.github.public_repositories | where: 'name', item.name | first %}
+    <a class="card" href="https://github.com/{{ site.author }}/{{ item.name }}" rel="noopener" target="_blank">
+      <div class="card-top">
+        <span class="tile {{ item.icon }}">{% include icon.html name=item.icon %}</span>
+        {% include icon.html name='external' %}
+      </div>
+      <h3>{{ item.name | escape }}</h3>
+      <p>{{ item.description | escape }}</p>
+      <div class="meta">
+        <span><i class="{{ item.language }}"></i>{{ item.language }}</span>
+        <span>{% include icon.html name='star' %}{{ repo.stargazers_count | default: item.stars }}</span>
+        {% if item.fork %}<span>{% include icon.html name='fork' %}Fork</span>{% endif %}
+      </div>
+    </a>
+  {% endfor %}
+</div>
