@@ -5,11 +5,6 @@ tags: [随笔]
 
 欢迎来访，我是繁星。这个小站有两个入口：一个放代码，一个写文章。
 
-## 从一份 Python 大作业说起
-
-[Python_Homework](https://github.com/FanXing-CN/Python_Homework) 里有两个文件，一个叫 `MovieManagementSystem.py`，另一个叫 `BilibiliVideo.py`。前一个是电影管理系统，后一个是 B 站视频下载工具。两个看起来没什么关系的小程序，因为同一门课住进了同一个仓库。
-
-在 GitHub 上，点进一个文件就能看到代码。不过，光看文件名，很难知道它们为什么会放在一起。这也是我想在项目列表旁边留一块地方写字的原因。
 
 ## 这里会写些什么
 
